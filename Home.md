@@ -8,7 +8,7 @@ view top scores in the game, view the "how to play" screen, and in later version
 ##Grade Levels:
 ### C level
 - Cheat mode: invincibility, skip to locations in level, spawn enemies/items (A level)
-- Levels of difficulty: easy/medium/hard - more obstacles, smaller platforms 
+- Levels of difficulty: easy, medium, hard - more obstacles, smaller platforms 
 - Scoring based on speed, collectibles
 - Help/how to play screen
 - Top scores of players
