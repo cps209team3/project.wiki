@@ -7,18 +7,18 @@ The game will open with a home screen, where the user can click "start game", ch
 view top scores in the game, view the "how to play" screen, and in later versions, select the number of players
 ##Grade Levels:
 ### C level
-* Cheat mode: player is invincible/ isn't hurt by objects/ automatically skip to end
-- Levels of difficulty: easy/medium/hard - more obstacles/smaller platforms 
-- Scoring based on quickness/ collectable coin or ring to gain points
-- Help screen telling user how to play
+- Cheat mode: invincibility, skip to locations in level, spawn enemies/items (A level)
+- Levels of difficulty: easy/medium/hard - more obstacles, smaller platforms 
+- Scoring based on speed, collectibles
+- Help/how to play screen
 - Top scores of players
-- Home screen links to play, level of difficulty, help screen, top scores screen
+- Home screen links to play, help screen, top scores screen
 - Platform: program will run on Linux VM
 - Screen moves simultaneously with character (character is centered horizontally on the screen)
 - Character animated with movement
 
 ### B level
-* Save/Load feature: user will be able to resume their previous session and save the current one
+- Save/Load feature: user will be save and load the state of the game
 - Platform: program will run on Windows and Linux
 - Screen moves when character moves close enough to either side of the window
 - Sound effects
