@@ -13,8 +13,8 @@ view top scores in the game, view the "how to play" screen, and in later version
 - Help screen telling user how to play
 - Top score of game
 - Home screen links to play, level of difficulty, help screen, top scores screen
-- Platform: program will run on Linux vm 
-- Screen moves simultaneously with character 
+- Platform: program will run on Linux VM
+- Screen moves simultaneously with character (character is centered horizontally on the screen)
 
 ### B level
 * Save/Load feature: user will be able to resume their previous session and save the current one
