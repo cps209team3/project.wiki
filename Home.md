@@ -1,6 +1,6 @@
 # Welcome to the CpS 209 team 3 project home page!
 ##Introduction
-Our game concept is a side-scrolling platformer game similar to the Mario and Sonic the Hedgehog games. 
+This game concept is a platforming game similar to Mario or Sonic. This game will include a player going through a level jumping from one platform to the next in order collecting coins and trying to get the highest score. There will be several levels of difficulty, which the user will play through and complete. The highest scores will be saved and displayed at the end of each game. 
 
 ##Details
 The game will open with a home screen, where the user can click "start game", change the level of difficulty, 
