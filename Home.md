@@ -24,7 +24,8 @@ view top scores in the game, view the "how to play" screen, and in later version
 
 ### A level
 - items: user will be able to pick up different items
-- enemies: enemy objects will move independently around the enivornment, endangering the user's character
+- enemies: enemy objects will move independently around the environment, endangering the user's character
+
 ### Bonus
 - multiplayer networking 
 - platform - program will run on Windows without QT installed
