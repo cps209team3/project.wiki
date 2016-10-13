@@ -15,11 +15,13 @@ view top scores in the game, view the "how to play" screen, and in later version
 - home screen links to play, level of difficulty, help screen, top scores screen
 - platform - program will run on Linux vm 
 - screen moves simultaneously with character 
+
 ### B level
 * Save/Load feature: user will be able to resume their previous session and save the current one
 - moving platforms: platforms that change their position on the x or y coordinates 
 - platform: program will run on Windows and Linux
 - screen moves when character moves close enough to either side of the window
+
 ### A level
 * Bonus
 - multiplayer networking 
