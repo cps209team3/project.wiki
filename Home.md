@@ -31,4 +31,4 @@ view top scores in the game, view the "how to play" screen, and in later version
 
 ### Bonus
 - Multiplayer networking 
-- Platform: program will run on Windows without QT installed
+- Platform: program will run on Windows without Qt installed
