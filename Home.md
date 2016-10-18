@@ -1,4 +1,4 @@
-# Welcome to the CpS 209 team 3 project home page!
+![Squatty](file:///C:/Users/Hayes%20Family/Documents/C++%20Projects/teamProject/Squatty.png)# Welcome to the CpS 209 team 3 project home page!
 ##Introduction
 This game is a platforming game similar to Mario or Sonic. These games, and ours, will include a player who moves horizontally and vertically in two dimensions by jumping and running in order to collect coins and achieve the highest score. There will be several levels of difficulty, which the user will play through and complete. The highest scores will be saved and displayed at the end of each game. 
 
