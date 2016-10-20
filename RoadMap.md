@@ -2,12 +2,27 @@
 
 ##Proof of Concept
 ### Zac's jobs:
+* Level file format
+* Screen widgets - widgets to switch between title screen, play screen, high scores screen, game over, etc.
+* Title screen interaction, load level
+
 ### Carter's jobs:
+* Frame timer
+* Time left timer
+* Coins + high score integration
+
 ### Ben's jobs:
+* Enemy class design
+
 ### Andrew's jobs:
+* Player movement; walking, jumping
+* Object::checkCollision() method
+* Standing on platforms
 
 ## Milestone 1: Alpha (October 31st)
 ### Zac's jobs:
+* Scrolling background
+
 ### Carter's jobs:
 ### Ben's jobs:
 ### Andrew's jobs:
