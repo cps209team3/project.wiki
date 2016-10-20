@@ -7,6 +7,7 @@
 * Title screen interaction, load level
 
 ### Carter's jobs:
+* World class (port over from prog3)
 * Frame timer
 * Time left timer
 * Coins + high score integration
