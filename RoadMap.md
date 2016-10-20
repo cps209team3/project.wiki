@@ -23,6 +23,15 @@
 
 ## Milestone 2: Beta (November 7th)
 ### Zac's jobs:
+* Medium & Hard level design
+* Moving platforms
+
 ### Carter's jobs:
+* Items & their effects
+* Sound effects
+
 ### Ben's jobs:
+* Cheat mode
+
 ### Andrew's jobs:
+* Multiplayer
