@@ -1,10 +1,11 @@
 #Things to implement
 
-##Proof of Concept
+## Milestone 1: Alpha (October 31st)
 ### Zac's jobs:
 * Level file format
 * Screen widgets - widgets to switch between title screen, play screen, high scores screen, game over, etc.
 * Title screen interaction, load level
+* Scrolling background
 
 ### Carter's jobs:
 * World class (port over from prog3)
@@ -19,14 +20,6 @@
 * Player movement; walking, jumping
 * Object::checkCollision() method
 * Standing on platforms
-
-## Milestone 1: Alpha (October 31st)
-### Zac's jobs:
-* Scrolling background
-
-### Carter's jobs:
-### Ben's jobs:
-### Andrew's jobs:
 
 ## Milestone 2: Beta (November 7th)
 ### Zac's jobs:
