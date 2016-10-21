@@ -3,6 +3,9 @@
 # HishScore
 This class loads, saves, and updates high scores.
 
+* vector<int> scores holds high scores
+* vector<string> names 
+
 # LoadSave
 This class loads and saves the current state of a program.
 
