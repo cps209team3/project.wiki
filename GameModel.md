@@ -7,6 +7,7 @@ This class loads, saves, and updates high scores.
 * vector<int> scores - holds high scores
 * vector<string> names - holds high score names
 
+### Methods
 * void loadScores() - loads high scores from a file
 * void saveScores() - saves high scores to a file
 * void newHighScore(int) - adds a new high score
@@ -15,14 +16,17 @@ This class loads, saves, and updates high scores.
 # LoadSave
 This class loads and saves the current state of a program.
 
+### Variables 
 * static LoadSave* loadsave - instance of loadsave
 
+### Methods
 * void load(string filename) - loads the game saved in <filename>
 * void save(string filename) - saves the game in <filename>
 
 # CollisionDetails
 This class stores all the details about collision between two objects.
 
+### Variables 
 * int overlapX1 - the x where the overlap begins
 * int overlapX2 - the x where the overlap ends
 * int overlapY1 - the y where the overlap begins
@@ -32,14 +36,17 @@ This class stores all the details about collision between two objects.
 # World
 This class keeps a collection of Objects.
 
+### Variables 
 * vector<Objects *> Objects - stores a collection of all the objects in the world except the player
 * Player* player - the player of the game
 
+### Methods
 * void reset() - resets all the items in the world
 
 # Object
 This class is an abstract class which all the other objects inherent from.
 
+### Variables 
 * int x - x of the top left of the object
 * int y - y of the top left of the object
 * int width - the width of the object
@@ -47,6 +54,7 @@ This class is an abstract class which all the other objects inherent from.
 * QString image - the image associated with the object
 * QLabel* label - label associated with the object
 
+### Methods
 * collisionDetails * checkCollision(Object *) - checks to see if two objects colliding, returns null if did not collide
 * void saveObject(fstream *) - saves an object to a file
 * void loadObject(string) - loads an object from a string 
@@ -55,10 +63,12 @@ This class is an abstract class which all the other objects inherent from.
 # Player
 This class holds the object the player manipulates.
 
+### Variables 
 * int xSpeed - how fast a object is moving horizontally
 * int ySpeed - how fast a object is moving vertically
 * Item* currentItem - the item that the player currently possess
 
+### Methods
 * void jump() - preforms a jump by setting ySpeed to 10
 * void moveRight() - performs a move to the right 
 * void moveLeft() - preforms a move to the left
@@ -67,9 +77,11 @@ This class holds the object the player manipulates.
 # Enemy
 This class holds moving enemies that harm the player on collision.
 
+### Variables 
 * int speed - the speed the enemy moves at
 * int damage - how much damage the enemy does
 
+### Methods
 * void move() - moves the enemy back and forth 
 
 # Platforms
@@ -78,6 +90,7 @@ This class represents the platforms that the player stands on.
 # MovingPlatform
 This class holds a platform that moves along a predetermined path.
 
+### Variables 
 * int xSpeed - how fast the platform is moving horizontally
 * int ySpeed - how fast the platform is moving vertically
 * int maxX - the farthest right the platform can move
@@ -88,11 +101,13 @@ This class holds a platform that moves along a predetermined path.
 # Collectible
 This class is an abstract class for items the player can collect.
 
+### Methods
 * void Collected() - removes the item from the world
 
 # Coin
 This is a collectible which adds to the player score.
 
+### Variables 
 * int amount - the point value of the coin
 
 # Item
