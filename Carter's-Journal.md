@@ -3,3 +3,4 @@
 * October 17th: 30 minutes spent revising group wiki page
 * October 18th: 2 hours and 30 minutes spent meeting with group and writing high score class with save/load
 * October 19th: 2 hours and 40 minutes spent working on world class, wiki pages and meeting with group
+* October 20th: 1 hour and 20 minutes spent working on coin/ collectible classes, adding a constructor to prevent copying in highscore.h, and adding to world.cpp and world.h.
