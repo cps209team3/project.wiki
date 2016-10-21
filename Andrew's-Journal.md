@@ -1,4 +1,4 @@
-date	      hours	minutes	total	description
+date	  ___    hours	minutes	total	description
 
 10/13/2016	0	15	0.25	in class work
 
