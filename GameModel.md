@@ -3,7 +3,7 @@
 # HishScore
 This class loads, saves, and updates high scores.
 
-## Variables 
+### Variables 
 * vector<int> scores - holds high scores
 * vector<string> names - holds high score names
 
