@@ -1,6 +1,6 @@
 ![](https://github.com/cps209team3/project/blob/master/ClassDiagram.png)
 
-# HishScore
+# HighScore
 This class loads, saves, and updates high scores.
 
 ### Variables 
@@ -11,7 +11,7 @@ This class loads, saves, and updates high scores.
 * void loadScores() - loads high scores from a file
 * void saveScores() - saves high scores to a file
 * void newHighScore(int) - adds a new high score
-* int getScore(int) - retrieves the score in position <int>
+* int getScore(int) - retrieves the score in position `int`
 
 # LoadSave
 This class loads and saves the current state of a program.
@@ -20,8 +20,8 @@ This class loads and saves the current state of a program.
 * static LoadSave* loadsave - instance of loadsave
 
 ### Methods
-* void load(string filename) - loads the game saved in <filename>
-* void save(string filename) - saves the game in <filename>
+* void load(string filename) - loads the game saved in `filename`
+* void save(string filename) - saves the game in `filename`
 
 # CollisionDetails
 This class stores all the details about collision between two objects.
@@ -31,7 +31,7 @@ This class stores all the details about collision between two objects.
 * int overlapX2 - the x where the overlap ends
 * int overlapY1 - the y where the overlap begins
 * int overlapY2 - the y where the overlap ends
-* Object* collided - the object that was collide with
+* Object* collided - the object that was collided with
 
 # World
 This class keeps a collection of Objects.
@@ -55,7 +55,7 @@ This class is an abstract class which all the other objects inherent from.
 * QLabel* label - label associated with the object
 
 ### Methods
-* collisionDetails * checkCollision(Object *) - checks to see if two objects colliding, returns null if did not collide
+* collisionDetails * checkCollision(Object *) - checks to see if two objects are colliding, returns null if did not collide
 * void saveObject(fstream *) - saves an object to a file
 * void loadObject(string) - loads an object from a string 
 * void collide(collisionDetails *) - after an object has collided this method determines what happens
@@ -88,7 +88,7 @@ This class holds moving enemies that harm the player on collision.
 This class represents the platforms that the player stands on.
 
 # MovingPlatform
-This class holds a platform that moves along a predetermined path.
+This class holds a platform that moves back and forth along a predetermined path.
 
 ### Variables 
 * int xSpeed - how fast the platform is moving horizontally
@@ -105,7 +105,7 @@ This class is an abstract class for items the player can collect.
 * void Collected() - removes the item from the world
 
 # Coin
-This is a collectible which adds to the player score.
+This is a collectible which adds to the player's score.
 
 ### Variables 
 * int amount - the point value of the coin
