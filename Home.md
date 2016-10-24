@@ -3,7 +3,7 @@
 * [Proposal](https://github.com/cps209team3/project/wiki/Proposal)
 * [Road Map](https://github.com/cps209team3/project/wiki/RoadMap)
 * [GameModel](https://github.com/cps209team3/project/wiki/GameModel)
-* Game File Format
+* [Game File Format](https://github.com/cps209team3/project/wiki/GameFileFormat)
 * [Network Protocol](https://github.com/cps209team3/project/wiki/NetworkProtocol)
 
 ### Journals
