@@ -4,7 +4,7 @@
 * [Road Map](https://github.com/cps209team3/project/wiki/RoadMap)
 * [GameModel](https://github.com/cps209team3/project/wiki/GameModel)
 * Game File Format
-* [Network Protocol](https://github.com/cps209team3/project/wiki/Network-Protocol)
+* [Network Protocol](https://github.com/cps209team3/project/wiki/NetworkProtocol)
 
 ### Journals
 
