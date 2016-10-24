@@ -11,7 +11,7 @@ _**Player:**_ **player,x,y,width,height,xSpeed,ySpeed,item,health** (item and he
 _**Platform:**_ **platform,x,y,width,height**  
 _**Collectible:**_ **kind of collectible,x,y,width,height,value**  
 
-x's and y's should be relative to the beginning of the level
+x's and y's should be relative to the beginning of the level.
 
 ### Example:
 
