@@ -1,3 +1,14 @@
 #Table of Contents
 
-* stuff...
+* [Proposal](https://github.com/cps209team3/project/wiki/Proposal)
+* [Road Map](https://github.com/cps209team3/project/wiki/RoadMap)
+* [GameModel](https://github.com/cps209team3/project/wiki/GameModel)
+* Game File Format
+* [Network Protocol](https://github.com/cps209team3/project/wiki/Network-Protocol)
+
+### Journals
+
+* [Andrew's Journal](https://github.com/cps209team3/project/wiki/Andrew's-Journal)
+* [Ben's Journal](https://github.com/cps209team3/project/wiki/Ben's-Journal)
+* [Carter's Journal](https://github.com/cps209team3/project/wiki/Carter's-Journal)
+* [Zac's Journal](https://github.com/cps209team3/project/wiki/Zac's-Journal)
