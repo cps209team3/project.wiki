@@ -6,3 +6,5 @@
 * October 20th: 1 hour and 20 minutes spent working on coin/ collectible classes, adding a constructor to prevent copying in highscore.h, and adding to world.cpp and world.h.
 * October 22nd: 1 hour and 10 minutes spent mapping out how timers will work and display
 * October 24th: 3 hours and 5 minutes spent revising Mainwindow.cpp to include an ObjectLabel class, implementing a timer, fixing unit tests in the highscore.cpp file, and meeting with group to discuss plans for project.
+
+## Time spent: 13 hours and 15 minutes
