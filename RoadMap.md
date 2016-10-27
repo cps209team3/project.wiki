@@ -2,6 +2,7 @@
 
 ## Milestone 1: Alpha (October 31st)
 ### Zac's jobs:
+* Load/save game state classes
 * Level file format
 * Screen widgets - widgets to switch between title screen, play screen, high scores screen, game over, etc.
 * Title screen interaction, load level
