@@ -20,9 +20,9 @@ x's and y's should be relative to the beginning of the level.
 `0,0`  
 `player,10,80,25,48,0,0,none,4`  
 `platform,120,350,100,50`  
-`platform,120,350,100,50`  
-`platform,120,350,100,50`  
-`platform,120,350,100,50`  
+`platform,280,330,250,80`  
+`platform,550,300,20,100`  
+`platform,300,275,50,10`  
 `collectible,coin,10,80,32,32,10`  
 `collectible,coin,20,80,32,32,10`  
 `collectible,coin,30,80,32,32,10`  
