@@ -23,9 +23,9 @@ x's and y's should be relative to the beginning of the level.
 `platform,120,350,100,50`  
 `platform,120,350,100,50`  
 `platform,120,350,100,50`  
-`coin,10,80,10`  
-`coin,20,80,10`  
-`coin,30,80,10`  
-`coin,10,10,10`  
-`coin,10,50,50`  
-`coin,300,60,10`  
+`coin,10,80,32,32,10`  
+`coin,20,80,32,32,10`  
+`coin,30,80,32,32,10`  
+`coin,10,10,32,32,10`  
+`coin,10,50,32,32,50`  
+`coin,300,60,32,32,10`  
