@@ -13,4 +13,4 @@ _**Collectible:**_ **"collectible",x,y,width,height,image,kind of collectible,va
 
 x's and y's should be relative to the beginning of the level.
 
-**See one of the .lv files for an example
+**See one of the .lv files for an example**
