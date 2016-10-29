@@ -11,4 +11,4 @@
 * October 27th: 3 hours and 10 minutes spent working on coin functionality, scoring, creating high scores page, and debugging a few issues with the player id assignment/.lv file load feature.
 * October 28th: 1 hour and 45 minutes spent fixing coins to reset when player dies, adding the score total to the high scores page and beginning work on end game functionality
 
-## Time spent: 14 hours and 10 minutes
+## Time spent: 19 hours and 5 minutes
