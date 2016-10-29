@@ -12,6 +12,7 @@ _**Platform:**_ **"platform",x,y,width,height,image,xSpeed,ySpeed,xRange,yRange*
 _**Collectible:**_ **"collectible",x,y,width,height,image,kind of collectible,value** - can leave image blank (place an underscore as placeholder) since image is determined inside program
 _**Coin:**_**"coin",x,y,width,height,amount** - amount is the point value of collecting it
 _**Enemy:**_**"enemy",x,y,width,height,image,xSpeed,ySpeed**
+_**Finish:**_**"finish",x,y,width,height**
 
 
 x's and y's should be relative to the beginning of the level.
