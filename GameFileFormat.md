@@ -10,6 +10,9 @@ Then list of objects in the level in these formats (based on object):
 _**Player:**_ **"player",x,y,width,height,xSpeed,ySpeed,item,health** (item and health for later versions)  
 _**Platform:**_ **"platform",x,y,width,height,image,xSpeed,ySpeed,xRange,yRange** - image is filename of platform texture (xSpeed, ySpeed, xRange, and yRange are used for moving platforms)
 _**Collectible:**_ **"collectible",x,y,width,height,image,kind of collectible,value** - can leave image blank (place an underscore as placeholder) since image is determined inside program
+_**Coin:**_**"coin",x,y,width,height,amount** - amount is the point value of collecting it
+_**Enemy:**_**"enemy",x,y,width,height,image,xSpeed,ySpeed**
+
 
 x's and y's should be relative to the beginning of the level.
 
