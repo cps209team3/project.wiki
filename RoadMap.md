@@ -21,6 +21,7 @@
 * Player movement; walking, jumping
 * Object::checkCollision() method
 * Standing on platforms
+* Game Reset
 
 ## Milestone 2: Beta (November 7th)
 ### Zac's jobs:
