@@ -10,5 +10,8 @@
 * October 26th: 2 hours and 15 minutes spent working on collectible classes, debugging program for unit testing, and editing unit tests
 * October 27th: 3 hours and 10 minutes spent working on coin functionality, scoring, creating high scores page, and debugging a few issues with the player id assignment/.lv file load feature.
 * October 28th: 1 hour and 45 minutes spent fixing coins to reset when player dies, adding the score total to the high scores page and beginning work on end game functionality
+* October 29th: 2 hours and 30 minutes spent working on high screen GUI, finding artwork for and creating end game object functionality, and creating countdown timer
+* October 30th: 1 hour and 10 minutes spent debugging errors in my code
+* October 31st: 50 minutes spent working with team in class
 
-## Time spent: 19 hours and 5 minutes
+## Time spent: 23 hours and 35 minutes
