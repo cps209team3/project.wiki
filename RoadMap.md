@@ -24,8 +24,10 @@
 
 ## Milestone 2: Beta (November 7th)
 ### Zac's jobs:
-* Medium & Hard level design
+* Scrolling with a QScrollArea
 * Moving platforms
+* Pause menu
+* Save/load game states
 
 ### Carter's jobs:
 * Items & their effects
