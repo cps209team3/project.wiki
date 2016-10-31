@@ -37,4 +37,6 @@
 * Cheat mode
 
 ### Andrew's jobs:
+* Finish MapMaker
+* Easy, Medium, Hard level design
 * Multiplayer
