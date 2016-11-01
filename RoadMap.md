@@ -33,12 +33,15 @@
 
 ### Carter's jobs:
 * Finish High Score functionality
-* get end game object working
+* Get End game object working
+* Create help Screen
 * Items & their effects
 * Sound effects (if I have time)
 
 ### Ben's jobs:
 * Cheat mode
+* Complete Enemy Functionality
+* Add decorative items/background to world
 
 ### Andrew's jobs:
 * Finish MapMaker
