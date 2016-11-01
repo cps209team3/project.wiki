@@ -12,6 +12,6 @@
 * October 28th: 1 hour and 45 minutes spent fixing coins to reset when player dies, adding the score total to the high scores page and beginning work on end game functionality
 * October 29th: 2 hours and 30 minutes spent working on high screen GUI, finding artwork for and creating end game object functionality, and creating countdown timer
 * October 30th: 1 hour and 10 minutes spent debugging errors in my code
-* October 31st: 50 minutes spent working with team in class
+* October 31st: 2 hours and 55 minutes spent working with team in class and fixing bugs in program out of class
 
-## Time spent: 23 hours and 35 minutes
+## Time spent: 25 hours and 40 minutes
