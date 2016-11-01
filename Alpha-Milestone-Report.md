@@ -1,5 +1,10 @@
 ## Bugs
-* 
+* Colliding with an enemy while jumping sends you high into the air
+* Colliding with the edge of a platform sometimes moves player onto it
+* Some lag when handling lots of objects
+* When player is reset to beginning of level, enemies' positions are not reset
+* Reaching goal does nothing, rather makes running out of time cause Game Over, even if you have lives left
+* Closing program at title screen after a Game Over causes it to crash
 
 ## How to Play
 
