@@ -5,5 +5,17 @@
 **10/19/2016** - 1hr. - Worked on classes for load/save  
 **10/20/2016** - 1.5hrs. - Finished up design ideas; planned multiuser implementation; wrote up road map  
 **10/21/2016** - 0.25hrs. - Proofread and printed poject wiki  
+**10/22/2016** - 2.5 hrs. - Worked on GUI, populating world with objects and displaying them in the GUI  
+**10/23/2016** - 1hr. - Designed file format for level files; worked on method and code for loading levels  
+**10/23/2016** - 0.5hrs. - Finished method for loading levels  
+**10/24/2016** - 0.25hrs. - Worked on project wiki
+**10/24/2016** - 0.5hrs. - Designed title screen, hides when "Start" is clicked  
+**10/27/2016** - 10min. - Modified loadLevel method to fix crashing  
+**10/27/2016** - 0.75hrs. - Team meeting - discussed upcoming jobs
+**10/28/2016** - 2.75hrs. - Worked on level file loading and started on scrolling background  
+**10/29/2016** - 4hrs. - Implemented scrolling background, wrote Object::load method to configure objects  
+**10/30/2016** - 1.5hrs. - Wrote Object::save method, moved load object code from World class to LoadSave class  
+**10/31/2016** - 1hr. - Worked on alpha-related wiki docs
+**10/31/2016** - 1.5hrs. - Fixed timer issues, worked on wiki docs and issues for alpha release
 
-### Total time spent: 5.75hrs.
+### Total time spent: 22.75hrs.
