@@ -11,6 +11,7 @@ _**Player:**_ **"player",x,y,width,height,image,xSpeed,ySpeed,item,health** (ite
 _**Platform:**_ **"platform",x,y,width,height,image,xSpeed,ySpeed,xRange,yRange** - image is filename of platform texture (xSpeed, ySpeed, xRange, and yRange are used for moving platforms)
 _**Coin:**_**"coin",x,y,width,height,image** - amount is the point value of collecting it
 _**Enemy:**_**"enemy",x,y,width,height,image** - the speed and damage are constant
+_**FlyingEnemy:**_**"flyingenemy",x,y,width,height,image** - the vertical/horizontal speed and damage are constant
 _**Finish:**_**"finish",x,y,width,height,image**
 
 
