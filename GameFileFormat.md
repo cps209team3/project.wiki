@@ -12,7 +12,6 @@ _**Platform:**_ **"platform",x,y,width,height,image,xSpeed,ySpeed,xRange,yRange*
 _**Coin:**_**"coin",x,y,width,height,image** - amount is the point value of collecting it
 _**Enemy:**_**"enemy",x,y,width,height,image** - the speed and damage are constant
 _**FlyingEnemy:**_**"flyingenemy",x,y,width,height,image** - the vertical/horizontal speed and damage are constant  
-
 _**Finish:**_**"finish",x,y,width,height,image**
 
 
