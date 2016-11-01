@@ -10,6 +10,6 @@
 * 180 - Worked on enemies - 10/28/2016
 * 180 - Worked some more on enemies - 10/29/2016
 * 120 - Worked on integrating and bugfixes - 10/30/2016
-* 120 - Pushing ALPHA version - 10/31/2016
+* 180 - Pushing ALPHA version - 10/31/2016
 
-Total: 19 Hours
+Total: 20 Hours
