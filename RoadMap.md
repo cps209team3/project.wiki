@@ -10,6 +10,7 @@
 
 ### Carter's jobs:
 * World class (port over from prog3)
+* ItemLabel class
 * Frame timer
 * Time left timer
 * Coins + high score integration
@@ -31,8 +32,10 @@
 * Save/load game states
 
 ### Carter's jobs:
+* Finish High Score functionality
+* get end game object working
 * Items & their effects
-* Sound effects
+* Sound effects (if I have time)
 
 ### Ben's jobs:
 * Cheat mode
