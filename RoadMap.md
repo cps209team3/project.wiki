@@ -26,7 +26,6 @@
 
 ## Milestone 2: Beta (November 7th)
 ### Zac's jobs:
-* Scrolling with a QScrollArea
 * Moving platforms
 * Pause menu
 * Save/load game states
