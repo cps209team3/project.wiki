@@ -1,7 +1,7 @@
 **Format:** Comma-delimited  
 Extension .lv for level files, .save for save states (both will really just be text files)
 
-Start with **totalTime,timeLeft**  
+Start with time - **totalTime,timeLeft**  
 Level size - **width,height**  
 Screen bounds - **x,y** - coordinate with respect to the level at which the viewing area should start
 
