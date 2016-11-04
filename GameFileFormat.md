@@ -4,6 +4,7 @@ Extension .lv for level files, .save for save states (both will really just be t
 Start with **time left**  
 Level size - **width,height**  
 Screen bounds - **x,y** - coordinate with respect to the level at which the viewing area should start
+Player start coordinates - **x,y** - where the player starts upon loading a level or falling in a pit
 
 Then list of objects in the level in these formats (based on object):
 
