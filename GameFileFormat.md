@@ -4,11 +4,10 @@ Extension .lv for level files, .save for save states (both will really just be t
 Start with **time left**  
 Level size - **width,height**  
 Screen bounds - **x,y** - coordinate with respect to the level at which the viewing area should start
-Player start coordinates - **x,y** - where the player starts upon loading a level or falling in a pit
 
 Then list of objects in the level in these formats (based on object):
 
-_**Player:**_ **"player",x,y,width,height,image,xSpeed,ySpeed,item,health** (item and health for later versions)  
+_**Player:**_ **"player",x,y,width,height,image,startX,startY,xSpeed,ySpeed,item,health** (item and health for later versions)  
 _**Platform:**_ **"platform",x,y,width,height,image,xSpeed,ySpeed,xRange,yRange** - image is filename of platform texture (xSpeed, ySpeed, xRange, and yRange are used for moving platforms)
 _**Coin:**_**"coin",x,y,width,height,image** - amount is the point value of collecting it
 _**Enemy:**_**"enemy",x,y,width,height,image** - the speed and damage are constant
