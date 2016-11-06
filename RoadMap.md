@@ -26,9 +26,9 @@
 
 ## Milestone 2: Beta (November 7th)
 ### Zac's jobs:
-* Moving platforms
-* Pause menu
-* Save/load game states
+* `Complete`  Moving platforms
+* `Complete`  Pause menu
+* `Complete`  Save/load game states
 
 ### Carter's jobs:
 * Finish High Score functionality
