@@ -5,7 +5,7 @@ Start with **name of level** - _should be the same as the filename only without 
 Time - **totalTime,timeLeft**  
 Level size - **width,height**  
 Screen bounds - **x,y** - coordinate with respect to the level at which the viewing area should start
-**Score** - 0 for .lv files, but something else for .save files
+**Score** - 0 for .lv files, but something else for .save files**
 **file path of background image** - relative to executable folder; prefix with : to reference resource file
 
 Then list of objects in the level in these formats (based on object):
