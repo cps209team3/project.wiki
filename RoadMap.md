@@ -17,6 +17,8 @@
 
 ### Ben's jobs:
 * `Complete`  Enemy class design
+* `Complete`  Player animation
+* `Complete`  Player damage
 
 ### Andrew's jobs:
 * `Complete`  Player movement; walking, jumping
@@ -38,9 +40,12 @@
 * Sound effects (if I have time)
 
 ### Ben's jobs:
-* Cheat mode
-* Complete Enemy Functionality
-* Add decorative items/background to world
+* `Complete`  Cheat mode
+* `Complete`  Enemy Functionality
+* `Complete`  Add decorative items/background to world
+* `Complete`  Player jumping and kicking atacks 
+* `Complete`  Collectible power-ups
+* `Complete`  Art
 
 ### Andrew's jobs:
 * Finish MapMaker
