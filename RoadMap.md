@@ -33,10 +33,10 @@
 * `Complete`  Save/load game states
 
 ### Carter's jobs:
-* Finish High Score functionality
-* Get End game object working
-* Create help Screen
-* Items & their effects
+* `Complete`  Finish High Score functionality
+* `Complete`  Get End game object working
+* `Complete`  Create help Screen
+* `Complete`  Items & their effects
 * Sound effects (if I have time)
 
 ### Ben's jobs:
@@ -48,6 +48,6 @@
 * `Complete`  Art
 
 ### Andrew's jobs:
-* Finish MapMaker
-* Easy, Medium, Hard level design
+* `Complete`  Finish MapMaker
+* `Complete`  Easy, Medium, Hard level design
 * Multiplayer
