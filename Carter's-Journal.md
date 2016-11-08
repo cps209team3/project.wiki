@@ -13,5 +13,12 @@
 * October 29th: 2 hours and 30 minutes spent working on high screen GUI, finding artwork for and creating end game object functionality, and creating countdown timer
 * October 30th: 1 hour and 10 minutes spent debugging errors in my code
 * October 31st: 2 hours and 55 minutes spent working with team in class and fixing bugs in program out of class
+* November 1st: 30 minutes spent fixing on end game object
+* November 2nd: 1 hour and 25 minutes spent working on high score GUI functionality
+* November 3rd: 45 minutes spent rewriting high score class to write to multiple files based on level
+* November 4th: 1 hour spent beginning work on collectible objects, task transferred over to ben
+* November 5th: 2 hours and 5 minutes spent finding sound effects, writing and recording music for background music, and brainstorming/ writing up algorithm for 
+* November 6th: 3 hours and 10 minutes spent writing sound effects code and trying to find workaround to 'defaultServiceProvider::requestService(): no service found for - "org.qt-project.qt.mediaplayer"'error in adding sounds
+* November 7th: 4 hours and 15 minutes spent fixing sounds and debugging project code and updating and printing project wikis
 
-## Time spent: 25 hours and 40 minutes
+## Time spent: 39 hours and 20 minutes
