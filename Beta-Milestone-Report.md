@@ -2,7 +2,7 @@
 * Andrew Price - 40.5 hrs.
 * Benjamin Steenhoek - __hrs.
 * Carter Shean - 39.3 hrs.
-* Zachary Hayes - __hrs.
+* Zachary Hayes - 38 hrs.
 
 ## Bugs
 * Colliding with the edge of a platform sometimes moves player onto it
