@@ -32,6 +32,7 @@
 * `Complete`  Moving platforms
 * `Complete`  Pause menu
 * `Complete`  Save/load game states
+* `Complete`  Items wearing off
 
 ### Carter's jobs:
 * `Complete`  Finish High Score functionality
