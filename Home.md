@@ -1,7 +1,8 @@
 #Table of Contents
 
 * [Proposal](https://github.com/cps209team3/project/wiki/Proposal)
-* [Alpha Milestone Report](https://github.com/cps209team3/project/wiki/Alpha-Milestone-Report)  
+* [Alpha Milestone Report](https://github.com/cps209team3/project/wiki/Alpha-Milestone-Report)
+* [Beta Milestone Report](https://github.com/cps209team3/project/wiki/Beta-Milestone-Report)  
     ---
 * [Road Map](https://github.com/cps209team3/project/wiki/RoadMap)
 * [GameModel](https://github.com/cps209team3/project/wiki/GameModel)
