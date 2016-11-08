@@ -37,7 +37,7 @@
 * `Complete`  Get End game object working
 * `Complete`  Create help Screen
 * `Complete`  Items & their effects
-* Sound effects (if I have time)
+* `Complete`  Sound effects
 
 ### Ben's jobs:
 * `Complete`  Cheat mode
@@ -50,4 +50,5 @@
 ### Andrew's jobs:
 * `Complete`  Finish MapMaker
 * `Complete`  Easy, Medium, Hard level design
+* `Complete`  Sound effects
 * Multiplayer
