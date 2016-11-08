@@ -11,5 +11,10 @@
 * 180 - Worked some more on enemies - 10/29/2016
 * 120 - Worked on integrating and bugfixes - 10/30/2016
 * 180 - Pushing ALPHA version - 10/31/2016
+* 180 - Working on collectibles	11/1/2016
+* 240 - Working on cheats - 11/2/2016
+* 120 - Worked on misc. - 11/3/2016
+* 300 - Fixed enemies, collectibles, cheatmode, and attacking. - 11/4/2016
+* 60 - Squashing bugs - 11/6/2016
 
-Total: 20 Hours
+Total: 35 Hours
