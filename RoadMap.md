@@ -14,6 +14,7 @@
 * `Complete`  Frame timer
 * `Complete`  Time left timer
 * `Complete`  Coins + high score integration
+* `Complete`  Life System
 
 ### Ben's jobs:
 * `Complete`  Enemy class design
@@ -35,9 +36,10 @@
 ### Carter's jobs:
 * `Complete`  Finish High Score functionality
 * `Complete`  Get End game object working
-* `Complete`  Create help Screen
+* `Complete`  Create Help Screen
 * `Complete`  Items & their effects
-* `Complete`  Sound effects
+* `Complete`  Sound Effects
+* `Complete`  Create Music
 
 ### Ben's jobs:
 * `Complete`  Cheat mode
