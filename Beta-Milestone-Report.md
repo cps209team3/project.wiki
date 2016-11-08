@@ -1,0 +1,17 @@
+## Team
+* Andrew Price - __hrs.
+* Benjamin Steenhoek - __hrs.
+* Carter Shean - __hrs.
+* Zachary Hayes - __hrs.
+
+## Bugs
+* Colliding with an enemy while jumping sends you high into the air
+* Colliding with the edge of a platform sometimes moves player onto it
+* Some lag when handling lots of objects
+* When player is reset to beginning of level, enemies' positions are not reset
+* Reaching goal does nothing, rather makes running out of time cause Game Over, even if you have lives left
+* Closing program at title screen after a Game Over causes it to crash
+
+## How to Play
+
+Launch the program to see the title screen. From here, you can view high scores or start the game. When you start, use the left and right arrow keys to move and the spacebar to jump. In the top-left corner of the screen, the amount of time you have to reach the goal is displayed. Walk through the level heading for the goal flag before time runs out. You have three lives to accomplish this before it's Game Over. If you touch an enemy, run out of time, or fall into a pit, you'll lose a life. Except for touching an enemy, losing a life will reset the timer, your score, and your progress through the level. When you get a Game Over, press the button to return to the title screen. At this point in development, nothing happens when you collide with the goal.
