@@ -1,5 +1,5 @@
 ## Team
-* Andrew Price - __hrs.
+* Andrew Price - 40.5 hrs.
 * Benjamin Steenhoek - __hrs.
 * Carter Shean - __hrs.
 * Zachary Hayes - __hrs.
