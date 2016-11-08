@@ -5,12 +5,12 @@
 * Zachary Hayes - __hrs.
 
 ## Bugs
-* Colliding with an enemy while jumping sends you high into the air
 * Colliding with the edge of a platform sometimes moves player onto it
-* Some lag when handling lots of objects
+* Colliding with the right side of a moving platform does not push/stop player; puts him inside instead
 * When player is reset to beginning of level, enemies' positions are not reset
-* Reaching goal does nothing, rather makes running out of time cause Game Over, even if you have lives left
-* Closing program at title screen after a Game Over causes it to crash
+* Player's sprite is sized strangely when wing or shield items are applied and player gets hurt or attacks in midair
+* Game checks for a high score even if you die and get a Game Over
+* Rarely, the game will crash when closing
 
 ## How to Play
 
