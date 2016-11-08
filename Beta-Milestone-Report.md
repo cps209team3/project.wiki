@@ -1,7 +1,7 @@
 ## Team
 * Andrew Price - 40.5 hrs.
 * Benjamin Steenhoek - __hrs.
-* Carter Shean - __hrs.
+* Carter Shean - 39.3 hrs.
 * Zachary Hayes - __hrs.
 
 ## Bugs
