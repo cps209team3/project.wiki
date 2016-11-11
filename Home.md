@@ -1,5 +1,6 @@
 #Table of Contents
 
+* [Instructions](https://github.com/cps209team3/project/wiki/Instructions)
 * [Proposal](https://github.com/cps209team3/project/wiki/Proposal)
 * [Alpha Milestone Report](https://github.com/cps209team3/project/wiki/Alpha-Milestone-Report)
 * [Beta Milestone Report](https://github.com/cps209team3/project/wiki/Beta-Milestone-Report)  
