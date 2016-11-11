@@ -1,4 +1,4 @@
-![](https://github.com/cps209team3/project/blob/master/ClassDiagram.png)
+![](https://cloud.githubusercontent.com/assets/22283396/20200900/274c52be-a782-11e6-9203-0b9775098c01.png)
 
 # HighScore
 This class loads, saves, and updates high scores.
