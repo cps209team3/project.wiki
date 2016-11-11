@@ -67,7 +67,7 @@ Cheat mode allows you to automatically defeat enemies, equips you with wings and
 
 ---cheat mode---
 
-## Map Maker
+# Map Maker
 From the Title Screen, you can launch the companion application called Map Maker. This program provides a GUI interface for creating level files.
 
 ---map maker---
