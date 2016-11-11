@@ -8,7 +8,7 @@ Get to the goal flag at the end of the level without falling or bashing into ene
 **Pause game** - P
 
 ## Title Screen Navigation
-When you launch the game, the title screen is displayed
+When you launch the game, the title screen is displayed.
 
 ---titlescreen---
 
