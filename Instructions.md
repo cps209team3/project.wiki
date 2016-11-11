@@ -4,7 +4,7 @@ Get to the goal flag at the end of the level without falling or bashing into ene
 ## Controls
 **Move** - Left and right arrow keys  
 **Jump** - Spacebar  
-**Kick (attack)** - A
+**Kick (attack)** - A  
 **Pause game** - P
 
 ## Title Screen Navigation
@@ -66,3 +66,20 @@ You can save to an Empty slot, or overwrite a previous save. Later, you can rest
 Cheat mode allows you to automatically defeat enemies, equips you with wings and a shield that never run out, stops the timer, and allows you to walk on the bottom of the screen instead of falling. You can turn it on and off from the pause screen. This is useful for testing a level, or just copping out of true gameplay to effortlessly reach the end. True gamers don't need cheat mode, though...
 
 ---cheat mode---
+
+## Map Maker
+From the Title Screen, you can launch the companion application called Map Maker. This program provides a GUI interface for creating level files.
+
+---map maker---
+
+Although you may still need to hand-edit the created .lv file, this application is extremely useful for getting the basic design down quickly. On the right, a window with all the available objects is displayed, as well as fields for editing things like time and level size. To add objects, click the icon of an object so that the button appears "pushed." You can "push" multiple buttons at a time, but only one can be pushed if you try to create an object (an error window will appear otherwise). For anything but platforms, simply push the button and click "Create Object" at the bottom to add it to the world. Once it's added, you can drag it into place with the mouse.
+
+For platforms, push the button for the type of texture you want, then set at least the width and height of the platform before clicking Create Object. If you want the platform to move, also specify x and y speed and x and y range. 1 is reasonably paced for speeds, so don't go higher than say, 3, unless you want to crank up the difficulty significantly.
+
+> (Moving platform parameters can be hard to get perfect just from guessing inside the Map Maker. To get these objects behaving just the way you want, it's recommended that you go ahead and save the level, test it out, and tweak the numbers by hand directly in the .lv file until it's perfect.)
+
+To delete objects, push the "Delete" button to turn on deleting, then click on the objects you want to remove. When done, click Delete again to switch back from erasing to moving objects.
+
+When you're done designing, enter the level name and click "Save." The level will be added to the "data" folder in the program directory, and you will be able to play the level by entering the name in the "Other Map" box on the title screen.
+
+> Note: Objects will be layered in the order you place them. So if you place an enemy, then place a decor item such as a bush, the enemy will be displayed under the bush if it moves to that area. To fix this, you'll need to watch the order in which you place objects, or rearrange the lines in the .lv file. If you choose to do the latter, the objects toward the top will be on bottom and the ones appearing last will be displayed on top of others.
