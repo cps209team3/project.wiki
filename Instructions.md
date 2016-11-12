@@ -29,7 +29,7 @@ In the upper right, your score, lives, and any equipped powerups are shown. Thes
 If you fall in a pit or run out of time, you'll lose a life and return to the level's beginning with your score reset. If you touch an enemy, you'll also lose a life, but you won't lose your score or have to start over. If you lose all of your lives, it's Game Over! You will then return to the Title Screen.
 
 ### Scoring
-Each coin is worth 50 points. Defeating enemies is worth 15 points. When you reach the end of the level, you'll receive a bonus 20 points for each second left on the clock.
+Each coin is worth 50 points. Defeating enemies is worth 15 points. When you reach the end of the level, you'll receive a bonus 2 points for each second left on the clock.
 
 ### Collectibles (coins and powerups)
 ![Coin](https://github.com/cps209team3/project/blob/master/images/goldCoin/goldCoin1.png) **Coins** - Coins are usually scattered throughout a level. Picking these up adds to your score (see Scoring above).  
