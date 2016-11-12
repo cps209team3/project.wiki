@@ -10,6 +10,7 @@
 * [GameModel](https://github.com/cps209team3/project/wiki/GameModel)
 * [Game File Format](https://github.com/cps209team3/project/wiki/GameFileFormat)
 * [Network Protocol](https://github.com/cps209team3/project/wiki/NetworkProtocol)
+* [Test Plan](https://github.com/cps209team3/project/wiki/Test-Plan)
 
 ### Journals
 
