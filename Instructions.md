@@ -32,7 +32,7 @@ If you fall in a pit or run out of time, you'll lose a life and return to the le
 Each coin is worth 50 points. Defeating enemies is worth 15 points. When you reach the end of the level, you'll receive a bonus 20 points for each second left on the clock.
 
 ### Collectibles (coins and powerups)
-![Coin](https://github.com/cps209team3/project/blob/master/images/goldCoin/goldCoin5.png) **Coins** - Coins are usually scattered throughout a level. Picking these up adds to your score (see Scoring above).  
+![Coin](https://github.com/cps209team3/project/blob/master/images/goldCoin/goldCoin1.png) **Coins** - Coins are usually scattered throughout a level. Picking these up adds to your score (see Scoring above).  
 ![Jump powerup](https://cloud.githubusercontent.com/assets/22283396/20233875/7fc0d51c-a842-11e6-8311-7f0f6d771fe4.png) **Winged Jump** - This awesome item allows you to jump in midair as much as you want while equipped. Soar over enemies or reach high ledges with this handy powerup!  
 ![Speed powerup](https://cloud.githubusercontent.com/assets/22283396/20233874/7fa69c74-a842-11e6-843f-4760d05bfdc1.png) **Speed Shoes** - These shoes allow you to move faster for a short time. Dash for the goal and get those remaining time points! Just be careful not to dash into an enemy or off an edge.  
 ![Shield powerup](https://cloud.githubusercontent.com/assets/22283396/20233873/7f8a898a-a842-11e6-8139-1c4a2e49c487.png) **Protective Shield** - Protects you from enemies. If you run into them, you'll still recoil, but the shield will preserve your life. There's still the risk of being bumped into a hole, though.  
