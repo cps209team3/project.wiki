@@ -32,19 +32,19 @@ If you fall in a pit or run out of time, you'll lose a life and return to the le
 Each coin is worth 50 points. Defeating enemies is worth 15 points. When you reach the end of the level, you'll receive a bonus 20 points for each second left on the clock.
 
 ### Collectibles (coins and powerups)
----coin image---**Coins** - Coins are usually scattered throughout a level. Picking these up adds to your score (see Scoring above).  
----jump powerup---**Winged Jump** - This awesome item allows you to jump in midair as much as you want while equipped. Soar over enemies or reach high ledges with this handy powerup!  
----speed powerup---**Speed Shoes** - These shoes allow you to move faster for a short time. Dash for the goal and get those remaining time points! Just be careful not to dash into an enemy or off an edge.  
----shield powerup---**Protective Shield** - Protects you from enemies. If you run into them, you'll still recoil, but the shield will preserve your life. There's still the risk of being bumped into a hole, though.  
----score powerup---**Double Score** - This item temporarily doubles the points you receive from coins and defeating enemies. Try to rack up as much as possible when this is in effect!
+![Coin](https://github.com/cps209team3/project/blob/master/images/goldCoin/goldCoin5.png) **Coins** - Coins are usually scattered throughout a level. Picking these up adds to your score (see Scoring above).  
+![Jump powerup](https://cloud.githubusercontent.com/assets/22283396/20233875/7fc0d51c-a842-11e6-8311-7f0f6d771fe4.png) **Winged Jump** - This awesome item allows you to jump in midair as much as you want while equipped. Soar over enemies or reach high ledges with this handy powerup!  
+![Speed powerup](https://cloud.githubusercontent.com/assets/22283396/20233874/7fa69c74-a842-11e6-843f-4760d05bfdc1.png) **Speed Shoes** - These shoes allow you to move faster for a short time. Dash for the goal and get those remaining time points! Just be careful not to dash into an enemy or off an edge.  
+![Shield powerup](https://cloud.githubusercontent.com/assets/22283396/20233873/7f8a898a-a842-11e6-8139-1c4a2e49c487.png) **Protective Shield** - Protects you from enemies. If you run into them, you'll still recoil, but the shield will preserve your life. There's still the risk of being bumped into a hole, though.  
+![Score powerup](https://cloud.githubusercontent.com/assets/22283396/20233876/7fc7bda0-a842-11e6-86e3-8dd084b9d6a0.png) **Double Score** - This item temporarily doubles the points you receive from coins and defeating enemies. Try to rack up as much as possible when this is in effect!
 
 Once picked up, powerups immediately go into effect and last 15 seconds. After that time, they'll wear off. Careful with the wings after about 12 seconds...
 
 ### Enemies
 There are two types of enemies:
 
----ground enemy---**Ground robot** - This guy roams around on the ground. He'll stop and turn around at the edge of a platform.  
----flying enemy---**Flying robot** - This bot flies left and right a set distance in an up and down pattern. They're especially annoying over a gap you have to clear.
+![Ground robot](https://github.com/cps209team3/project/blob/master/images/groundrobot.png) **Ground robot** - This guy roams around on the ground. He'll stop and turn around at the edge of a platform.  
+![Flying robot](https://github.com/cps209team3/project/blob/master/images/flyingrobot.png) **Flying robot** - This bot flies left and right a set distance in an up and down pattern. They're especially annoying over a gap you have to clear.
 
 Enemies can be defeated by jumping on top of them or colliding with them during a kick. Flying enemies, thankfully, can also be dispatched by jumping and hitting them from below. Kicks work even in midair, so if you're running through and encounter a flying enemy, you could be reckless and jump right at it, executing a kick right before contact.
 
