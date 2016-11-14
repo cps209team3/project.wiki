@@ -16,5 +16,8 @@
 * 120 - Worked on misc. - 11/3/2016
 * 300 - Fixed enemies, collectibles, cheatmode, and attacking. - 11/4/2016
 * 60 - Squashing bugs - 11/6/2016
+* 180 - Fixing bugs - 11/11/2016
+* 120 - Prettying up - 11/12/2016
+* 120 - Added Unit Test - 11/13/2016
 
-Total: 35 Hours
+Total: 42 Hours
