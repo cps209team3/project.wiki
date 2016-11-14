@@ -21,7 +21,7 @@
 
 ### Test 3
 1.	Start a level with powerups (you may need to play different levels in order to test them all).
-2.	Obtain a score powerup and collect at least one coin and defeat at least one enemy. **The score should increment 100pts. for the coin and 15pts. for the enemy.**
+2.	Obtain a score powerup and collect at least one coin and defeat at least one enemy. **The score should increment 100pts. for the coin and 30pts. for the enemy.**
 3.	Clear the level with the score powerup equipped. **The score should not increment double for the time bonus.**
 4.	Obtain a shield powerup and collide with an enemy from the left and right. **In both cases, the player should recoil, but not lose a life.**
 5.	Obtain a speed powerup and move around with it equipped and compare to movement when it wears off. **The player’s speed should be increased with the powerup in effect, but return to normal after the effect ends.**
