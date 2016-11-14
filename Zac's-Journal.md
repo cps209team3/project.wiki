@@ -25,6 +25,13 @@
 **11/4/2016** - 2.5 hrs. - Fleshed out file format for save states, integrated with object loading and saving  
 **11/5/2016** - 4.33 hrs. - Items wearing off, saving/loading save states to/from 3 slots  
 **11/6/2016** - 1.67 hrs. - Moving platforms, finished code for all PauseScreen buttons  
-**11/7/2016** - 0.5 hrs. - Wiki docs preparing for Beta release
+**11/7/2016** - 0.5 hrs. - Wiki docs preparing for Beta release  
+**11/9/2016** - 1 hr. - Worked on embedding fonts  
+**11/10/2016** - 4.75 hrs. - Multiple messages for end game screen; exception handling for loading/saving levels & states; added functionality for "data" folder in executable directory for .lv, .save, and score files; wrote Instructions wiki page; worked on sound effect functionality  
+**11/11/2016** - 2 hrs. - Took and added screenshots to wiki, some minor debugging, worked on coin animation  
+**11/12/2016** - 1.5 hrs. - Wrote test scripts, worked a little on animation semantics, tested program  
+**11/12/2016** - 1 hr. - Created title page for submission, tested and debugged some more  
+**11/13/2016** - 0.25 hrs. - Minor testing and debugging  
+**11/13/2016** - 1.5 hrs. - Ran test script, fixed some bugs; wrote personal report
 
-### Total time spent: 38.13 hrs.
+### Total time spent: 49.58 hrs.
