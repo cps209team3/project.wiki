@@ -56,4 +56,5 @@
 * `Complete`  Finish MapMaker
 * `Complete`  Easy, Medium, Hard level design
 * `Complete`  Sound effects
+* 'Complete'  Reduce lag
 * Multiplayer
