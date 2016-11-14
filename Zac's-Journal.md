@@ -1,3 +1,5 @@
+### Total time spent: 49.58 hrs.
+
 **10/13/2016** - 0.5 hr. - Brainstormed project ideas; got the GitHub repository and wiki created and working.  
 **10/13/2016** - 1.5 hrs. - Brainstormed some more; wrote up the project proposal.  
 **10/17/2016** - 5 min. - Edited wiki/project proposal  
