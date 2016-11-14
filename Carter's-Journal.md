@@ -17,8 +17,12 @@
 * November 2nd: 1 hour and 25 minutes spent working on high score GUI functionality
 * November 3rd: 45 minutes spent rewriting high score class to write to multiple files based on level
 * November 4th: 1 hour spent beginning work on collectible objects, task transferred over to ben
-* November 5th: 2 hours and 5 minutes spent finding sound effects, writing and recording music for background music, and brainstorming/ writing up algorithm for 
+* November 5th: 2 hours and 5 minutes spent finding sound effects, writing and recording music for background music, and brainstorming/ writing up algorithm for how they will work
 * November 6th: 3 hours and 10 minutes spent writing sound effects code and trying to find workaround to 'defaultServiceProvider::requestService(): no service found for - "org.qt-project.qt.mediaplayer"'error in adding sounds
 * November 7th: 4 hours and 15 minutes spent fixing sounds and debugging project code and updating and printing project wikis
+* November 10th: 2 hours and 45 minutes spent fixing high scores page to display correctly, fixing sound effects (they still crash on exit), and debugging other problems in code
+* November 11th: 1 hour and 15 minutes spent fixing coin animations and debugging sound effects (they needed to be pointers)
+* November 12th: 2 hours and 30 minutes spent fixing flag animation, end of game bonus, and editing/finding more sound effects
+* November 13th: 3 hours and 50 minutes spent working on wikis, fixing bug in arithmetic for end of game bonus, fixing bug in when sound effects play/ finalizing sound effects, and generally testing the program
 
-## Time spent: 39 hours and 20 minutes
+## Time spent: 49 hours and 10 minutes
