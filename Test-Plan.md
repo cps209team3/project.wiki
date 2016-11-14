@@ -43,4 +43,4 @@
 5.	Fall into a pit. **The player should be able to walk on and jump off of the bottom of the screen without dying.**
 
 ## Known bugs
-* None
+* If you exit a level with Cheat Mode, the next level you start will still have Cheat Mode on. Also, the wing and shield powerups will not be displayed as equipped, though their effects still persist.
