@@ -33,6 +33,8 @@
 * `Complete`  Pause menu
 * `Complete`  Save/load game states
 * `Complete`  Items wearing off
+* `Complete` Some work on animation
+* `Complete` Some work on sound effects
 
 ### Carter's jobs:
 * `Complete`  Finish High Score functionality
