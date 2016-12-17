@@ -12,7 +12,7 @@ When you launch the game, the title screen is displayed.
 
 ![Title screen](https://cloud.githubusercontent.com/assets/22283396/20234457/8dbd242a-a849-11e6-9c8b-3e0603d9a49e.png)
 
-From here, you can play a level, view high scores, launch the Map Maker application, view high scores for a level, or view the help screen.
+From here, you can play a level, view high scores for a level, launch the Map Maker application, or view the help screen.
 
 To start playing, choose one of the default levels: easy, medium, or hard. If you have a level created with the Map Maker, you can enter its name in the text field next to the "Other Map" button and play it by pushing the button. For this to work properly, exclude the .lv extension, and the file must be in the "data" folder in the program's directory. (If the folder does not exist, run the program once to create it.)
 
