@@ -1,4 +1,4 @@
-#Table of Contents
+# Table of Contents
 
 * [Instructions](https://github.com/cps209team3/project/wiki/Instructions)
 * [Proposal](https://github.com/cps209team3/project/wiki/Proposal)
